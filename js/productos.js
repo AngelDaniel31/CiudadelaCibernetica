@@ -13,7 +13,7 @@ const PRODUCTOS = [
     detalle: 'Limpia partes y componentes 250ml',
     precio: '$150 c/u',
     etiqueta: 'Disponible',
-    imagen: '/img/productos/alcholisopropilico.jpeg',
+    imagen: './img/productos/alcholisopropilico.jpeg',
   },
   {
     nombre: 'KIT TECLADO/MOUSE ACTECK',
