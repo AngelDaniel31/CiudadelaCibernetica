@@ -101,7 +101,7 @@ const PRODUCTOS = [
     detalle: '80 X 30 CM',
     precio: '$260',
     etiqueta: 'Disponible',
-    imagen: '/img/productos/tapetenaceb80-30.jpeg',
+    imagen: './img/productos/tapetenaceb80-30.jpeg',
   },
 
   /*
