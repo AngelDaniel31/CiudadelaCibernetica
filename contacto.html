@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto Ciudadela Cibernética</title>
+<meta name="description" content="Escríbenos por WhatsApp, correo o visítanos en Oaxaca de Juárez. Horario de atención y ubicación de Ciudadela Cibernética.">
+<meta name="theme-color" content="#140a20">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/normalize.css">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+ 
+<a class="salta-al-contenido" href="#contenido">Saltar al contenido</a>
+ 
+<header class="barra">
+  <div class="contenedor barra__interior">
+    <a class="marca" href="index.html">
+       <img class="marca__escudo" src="img/logo.jpg" alt="Logo">  <!--logo-->
+      <span class="marca__texto">Ciudadela Cibernética<span>Oaxaca</span></span>
+    </a>
+ 
+    <button class="menu__boton" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+ 
+    <nav class="menu" id="menu-principal" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="reparaciones.html">Reparaciones</a>
+      <a href="contacto.html" aria-current="page">Contacto</a>
+      <a class="boton boton--principal" data-whats="Hola Ciudadela Cibernética, tengo una duda.">Escríbenos</a>
+    </nav>
+  </div>
+</header>
+ 
+<main id="contenido">
+ 
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <h2>Hablemos</h2>
+        <p>
+          Escríbenos por WhatsApp para respuesta inmediata, o pasa a vernos al taller.
+          Aquí tienes todas las formas de encontrarnos.
+        </p>
+      </div>
+ 
+      <div class="contacto__grid">
+ 
+        <div class="contacto__info">
+ 
+          <div class="contacto__fila">
+            <div class="contacto__icono">
+              <img class="marca__escudo" src="img/msj.png" alt="mensaje">
+            </div>
+            <div class="contacto__texto">
+              <h3>WhatsApp / Teléfono</h3>
+              <p><a data-whats="Hola Ciudadela Cibernética, te escribo desde la página de contacto." class="dato-telefono"></a></p>
+            </div>
+          </div>
+ 
+          <div class="contacto__fila">
+            <div class="contacto__icono">
+             <img class="marca__escudo" src="img/gmail.png" alt="mensaje"> 
+            </div>
+            <div class="contacto__texto">
+              <h3>Correo</h3>
+              <p><a class="dato-correo" ></a></p>
+            </div>
+          </div>
+ 
+          <div class="contacto__fila">
+            <div class="contacto__icono">
+              <img class="marca__escudo" src="img/mapa.png" alt="mensaje">
+            </div>
+            <div class="contacto__texto">
+              <h3>Ubicación Fisica proximamente</h3>
+              <p class="dato-direccion"></p>
+            </div>
+          </div>
+ 
+          <div class="contacto__fila">
+            <div class="contacto__icono">
+            <img class="marca__escudo" src="img/horario.png" alt="mensaje">  
+            </div>
+            <div class="contacto__texto">
+              <h3>Horario</h3>
+              <p class="dato-horario"></p>
+              <p style="font-size:var(--t-sm);color:var(--niebla-tenue);margin-top:.2rem">Soporte remoto con cita previa</p>
+            </div>
+             
+          </div>
+
+             <div class="contacto__fila">
+                <div class="contacto__icono">
+            <img class="marca__escudo" src="img/redes.png" alt="mensaje">  
+            </div>
+           <div class="contacto__texto">
+              <h3>REDES SOCIALES</h3>
+              <p class="dato-redes"></p>
+              <p style="font-size:var(--t-sm);color:var(--niebla-tenue);margin-top:.2rem">facebook</p>
+            </div>
+            </div>
+
+        </div>
+ 
+        <div class="contacto__mapa">
+          <iframe
+            src="https://www.google.com/maps?q=Oaxaca+de+Ju%C3%A1rez,+Oaxaca&output=embed"
+            title="Ubicación de Ciudadela Cibernética en el mapa"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <section class="seccion" style="padding-top:0">
+    <div class="contenedor">
+      <div class="llamado">
+        <h2>¿Prefieres que te contestemos ya?</h2>
+        <p>Manda tu mensaje por WhatsApp y te respondemos en horario de tienda.</p>
+        <a class="boton boton--whats" data-whats="Hola Ciudadela Cibernética, te escribo desde la página de contacto.">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.13-.56.12-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.07s.9 2.4 1.02 2.57c.12.16 1.75 2.67 4.25 3.75.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+          Abrir WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+ 
+</main>
+ 
+<footer class="pie">
+  <div class="contenedor">
+    <div class="pie__grid">
+      <div>
+        <h4>Ciudadela Cibernética</h4>
+        <p style="font-size:.9rem;color:var(--niebla-tenue)">Venta, reparación e instalación de software para equipos de cómputo.</p>
+      </div>
+      <div>
+        <h4>Páginas</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="reparaciones.html">Reparaciones</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>WhatsApp: <span class="dato-telefono"></span></li>
+          <li><span class="dato-correo"></span></li>
+          <li><span class="dato-direccion"></span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horario</h4>
+        <ul>
+          <li><span class="dato-horario"></span></li>
+          <li>Soporte remoto con cita previa</li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie__nota">
+      <span>© <span class="dato-anio"></span> Ciudadela Cibernética. Todos los derechos reservados.</span>
+      <span>Hecho en Oaxaca</span>
+    </div>
+  </div>
+</footer>
+ 
+<a class="flotante" data-whats="Hola Ciudadela Cibernética 👋" aria-label="Escribir por WhatsApp">
+ <img class="marca__escudo" src="img/msj.png" alt="mensaje">
+</a>
+ 
+<script src="js/app.js"></script>
+</body>
+</html>
